@@ -12,9 +12,15 @@ Key ignore by Autorun. This is the list autorun will skip it if user press
 **⚠ Caution - Switch weapon and stance will not able to skip**
 
 ### Default Key
-`M` - Map
+```
+K - Compass
+2xK - Compass (Toggle)
+M - Map
+N - Night vision
+O - Watch
+2xO - Watch (Toggle)
 
-`N` - Night vision
+```
 
 ## Stop Key
 Stop the run if it is activated.
