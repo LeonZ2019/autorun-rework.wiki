@@ -8,7 +8,7 @@ Activate auto run feature.
 
 ## Disabled Key
 Key ignore by Autorun. This is the list autorun will skip it if user press
-
+**⚠ Caution - If Stop key is not set**
 **⚠ Caution - Switch weapon and stance will not able to skip**
 
 ### Default Key
