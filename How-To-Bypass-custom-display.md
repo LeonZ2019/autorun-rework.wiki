@@ -3,7 +3,7 @@
 ### What type of value do I need put inside the array?
 IDD Number such as 0 or 10
 
-### Default list will pre-set when mission start
+### Basic IDD list
 * 12 - map
 * 160 - uav terminal
 * 312 - zeus
@@ -11,6 +11,9 @@ IDD Number such as 0 or 10
 * 602 - inventory
 * 632 - team switch
 * 60492 - spectator
+
+### Which display will bypass in default?
+Map
 
 ### Example
 ```sqf
