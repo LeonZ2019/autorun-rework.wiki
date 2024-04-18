@@ -1,3 +1,5 @@
+You can located keys in Controls `Options > Controls > Autorun Rework > Auto Run Key`
+
 ## Auto Run Key
 Activate auto run feature.
 
