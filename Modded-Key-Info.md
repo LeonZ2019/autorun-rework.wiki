@@ -1,10 +1,13 @@
 You can located keys in Controls `Options > Controls > Autorun Rework > Auto Run Key`
 
 ## Auto Run Key
-Activate auto run feature.
+Activate auto run/walk feature.
 
-### Default Key
+### Auto Run Key
 `F5`
+
+### Auto Walk Key
+`F6`
 
 ## Disabled Key
 Key ignore by Autorun. This is the list autorun will skip it if user press
