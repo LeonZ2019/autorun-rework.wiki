@@ -9,6 +9,9 @@ Activate auto run/walk feature.
 ### Auto Walk Key
 `F6`
 
+### Auto Joy Key
+`F7`
+
 ## Disabled Key
 Key ignore by Autorun. This is the list autorun will skip it if user press
 **⚠ Caution - If Stop key is not set**
